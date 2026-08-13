@@ -1,0 +1,262 @@
+:root {
+  --bg: #e9ebee;
+  --card: #ffffff;
+  --ink: #131417;
+  --ink-dim: #5a5d64;
+  --line: rgba(19,20,23,0.1);
+  --pink: #ec5f9a;
+  --lime: #c3e05e;
+  --teal: #0d4a63;
+  --radius: 10px;
+  --maxw: 1180px;
+  --ff-display: 'Anton', sans-serif;
+  --ff-mono: 'Space Mono', monospace;
+  --ff-body: 'Inter', sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--ff-body);
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+/* ---------- Header ---------- */
+.art-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px clamp(20px, 5vw, 64px);
+  background: rgba(233,235,238,0.9);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.art-brand {
+  font-family: var(--ff-mono);
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+}
+.art-brand span { color: var(--pink); }
+
+.art-nav {
+  display: flex;
+  gap: 28px;
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.art-nav a { border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+.art-nav a:hover { border-color: var(--ink); }
+
+.art-nav-cta {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid var(--ink);
+  padding: 9px 18px;
+  border-radius: 999px;
+  transition: background 0.2s, color 0.2s;
+}
+.art-nav-cta:hover { background: var(--ink); color: var(--bg); }
+
+/* ---------- Hero ---------- */
+.art-hero {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 90px clamp(20px, 5vw, 64px) 60px;
+}
+
+.art-label {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  margin-bottom: 18px;
+}
+
+.art-hero h1 {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  font-size: clamp(40px, 7vw, 76px);
+  line-height: 1.05;
+  margin: 0 0 24px;
+  text-transform: lowercase;
+}
+.art-hero h1 span {
+  display: block;
+  text-transform: uppercase;
+  font-family: var(--ff-display);
+}
+
+.art-hero-sub {
+  max-width: 620px;
+  font-size: 17px;
+  color: var(--ink-dim);
+  margin-bottom: 22px;
+}
+.art-hero-sub strong { color: var(--ink); }
+
+.art-handle {
+  font-family: var(--ff-mono);
+  font-size: 14px;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 2px;
+}
+.art-handle:hover { color: var(--pink); border-color: var(--pink); }
+
+/* ---------- Intro / Projects ---------- */
+.art-intro {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 40px clamp(20px, 5vw, 64px) 80px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.art-intro h2 {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  font-size: clamp(36px, 6vw, 56px);
+  margin: 30px 0 20px;
+}
+.art-intro p {
+  max-width: 640px;
+  margin: 0 auto;
+  color: var(--ink-dim);
+  font-size: 15px;
+}
+
+.art-pills {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+.pill {
+  font-family: var(--ff-mono);
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 22px 30px;
+  border-radius: 999px;
+  border: 1.5px solid;
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+.pill:hover { transform: translateY(-2px); }
+.pill-pink { border-color: var(--pink); }
+.pill-pink:hover { background: var(--pink); color: #fff; }
+.pill-lime { border-color: var(--lime); }
+.pill-lime:hover { background: var(--lime); color: var(--ink); }
+.pill-teal { border-color: var(--teal); }
+.pill-teal:hover { background: var(--teal); color: #fff; }
+
+/* ---------- Gallery Sections ---------- */
+.art-section {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 60px clamp(20px, 5vw, 64px);
+  scroll-margin-top: 90px;
+}
+.art-section h2 {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  font-size: clamp(34px, 5vw, 52px);
+  margin: 6px 0 14px;
+}
+.art-section-note {
+  max-width: 560px;
+  color: var(--ink-dim);
+  font-size: 15px;
+  margin-bottom: 36px;
+}
+
+#graffiti .art-label, #graffiti h2 { color: var(--ink); }
+#graffiti { border-top: 3px solid var(--pink); }
+#portraiture { border-top: 3px solid var(--lime); }
+#graphic-design { border-top: 3px solid var(--teal); }
+
+.art-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.art-gallery img {
+  width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+/* ---------- Contact / Closing ---------- */
+.art-contact {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 90px clamp(20px, 5vw, 64px);
+  text-align: center;
+  border-top: 1px solid var(--line);
+}
+.art-contact h2 {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  font-size: clamp(38px, 7vw, 70px);
+  line-height: 1.05;
+  margin: 18px 0 34px;
+  text-transform: lowercase;
+}
+.art-contact h2 span { text-transform: uppercase; display: block; }
+
+.art-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 26px;
+  font-family: var(--ff-mono);
+  font-size: clamp(14px, 2vw, 18px);
+  font-weight: 700;
+}
+.art-contact-links a { border-bottom: 2px solid var(--pink); padding-bottom: 3px; }
+.art-contact-links a:hover { color: var(--pink); }
+
+.art-location { margin-top: 22px; color: var(--ink-dim); font-size: 14px; }
+
+.art-back-link {
+  display: inline-block;
+  margin-top: 40px;
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 2px;
+}
+.art-back-link:hover { color: var(--teal); border-color: var(--teal); }
+
+/* ---------- Footer ---------- */
+.art-footer {
+  border-top: 1px solid var(--line);
+  padding: 26px 20px;
+  text-align: center;
+  color: var(--ink-dim);
+  font-size: 13px;
+  font-family: var(--ff-mono);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 760px) {
+  .art-nav { display: none; }
+}
